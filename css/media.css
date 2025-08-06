@@ -1,0 +1,161 @@
+@media (max-width: 1450px) {
+    .navbar {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .desing__parent {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .products__parent {
+        margin: 0 20px;
+    }
+
+    .footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+@media (max-width: 1360px) {
+
+    .desing__parent {
+        justify-content: space-evenly !important;
+    }
+
+    .desing__parent-child img {
+        width: 500px;
+    }
+
+    .work {
+        margin-left: 20px !important;
+        margin-right: 20px !important;
+    }
+
+    .work__content-child {
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media (max-width:1300px) {
+    .products__parent {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+}
+
+@media (max-width: 1290px) {
+
+    .products__parent {
+        justify-content: center !important;
+        gap: 40px;
+    }
+
+}
+
+@media (max-width: 1100px) {
+    .way__content {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .way__content img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 1060px) {
+
+    .desing__parent {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .desing__parent-child img {
+        width: 100%;
+    }
+}
+
+@media (max-width: 750px) {
+    .way__content p {
+        width: 100% !important;
+    }
+
+    .work__content p {
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 660px) {
+
+    .footer__head {
+        justify-content: center !important;
+    }
+
+    .footer__content {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer__list {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .desing__parent-child h3 {
+        font-size: 22px !important;
+    }
+
+    .desing__parent-child a {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 430px) {
+    .desk__content h1 {
+        font-size: 30px !important;
+    }
+
+    .office__content h1 {
+        font-size: 30px !important;
+    }
+}
+
+@media (max-width: 370px) {
+
+    .footer__content-block p {
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 350px) {
+
+    .products__parent-child img {
+        width: 100%;
+    }
+
+    .products__parent-child {
+        text-align: center;
+    }
+
+    .footer__content-block input {
+        width: 100% !important;
+    }
+}
